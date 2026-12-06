@@ -18,7 +18,7 @@
     "worker:dev": "npm run worker:dev -w @veritygrid/api"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "typescript": "^7.0.2"
   },
   "engines": {
