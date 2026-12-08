@@ -18,10 +18,14 @@
     "worker:dev": "npm run worker:dev -w @veritygrid/api"
   },
   "devDependencies": {
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "typescript": "^7.0.2"
   },
   "engines": {
     "node": ">=22.11.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "effect": "3.22.1"
   }
 }
